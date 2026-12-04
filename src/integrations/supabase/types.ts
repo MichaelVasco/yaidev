@@ -42,6 +42,149 @@ export type Database = {
         }
         Relationships: []
       }
+      agent_execution_events: {
+        Row: {
+          created_at: string
+          details: NonNullable<Json>
+          event_type: string
+          execution_id: string
+          id: string
+          owner_id: string
+        }
+        ComputedFields: never
+        Insert: {
+          created_at?: string
+          details?: NonNullable<Json>
+          event_type: string
+          execution_id: string
+          id?: string
+          owner_id: string
+        }
+        Update: {
+          created_at?: string
+          details?: NonNullable<Json>
+          event_type?: string
+          execution_id?: string
+          id?: string
+          owner_id?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "agent_execution_events_owner_execution_fkey"
+            columns: ["execution_id", "owner_id"]
+            isOneToOne: false
+            referencedRelation: "agent_executions"
+            referencedColumns: ["id", "owner_id"]
+          },
+        ]
+      }
+      agent_executions: {
+        Row: {
+          action: string
+          agent_id: string | null
+          category: string
+          coins_spent: number
+          completed_at: string | null
+          created_at: string
+          duration_ms: number | null
+          error_code: string | null
+          id: string
+          model: string | null
+          module: string
+          owner_id: string
+          provider: string | null
+          started_at: string
+          status: string
+          workspace_session_id: string | null
+        }
+        ComputedFields: never
+        Insert: {
+          action: string
+          agent_id?: string | null
+          category: string
+          coins_spent?: number
+          completed_at?: string | null
+          created_at?: string
+          duration_ms?: number | null
+          error_code?: string | null
+          id?: string
+          model?: string | null
+          module?: string
+          owner_id: string
+          provider?: string | null
+          started_at?: string
+          status?: string
+          workspace_session_id?: string | null
+        }
+        Update: {
+          action?: string
+          agent_id?: string | null
+          category?: string
+          coins_spent?: number
+          completed_at?: string | null
+          created_at?: string
+          duration_ms?: number | null
+          error_code?: string | null
+          id?: string
+          model?: string | null
+          module?: string
+          owner_id?: string
+          provider?: string | null
+          started_at?: string
+          status?: string
+          workspace_session_id?: string | null
+        }
+        Relationships: [
+          {
+            foreignKeyName: "agent_executions_agent_id_fkey"
+            columns: ["agent_id"]
+            isOneToOne: false
+            referencedRelation: "agent_registry"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "agent_executions_workspace_session_id_fkey"
+            columns: ["workspace_session_id"]
+            isOneToOne: false
+            referencedRelation: "build_sessions"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
+      agent_registry: {
+        Row: {
+          config: NonNullable<Json>
+          created_at: string
+          description: string
+          id: string
+          name: string
+          owner_id: string
+          status: string
+          updated_at: string
+        }
+        ComputedFields: never
+        Insert: {
+          config?: NonNullable<Json>
+          created_at?: string
+          description?: string
+          id?: string
+          name: string
+          owner_id: string
+          status?: string
+          updated_at?: string
+        }
+        Update: {
+          config?: NonNullable<Json>
+          created_at?: string
+          description?: string
+          id?: string
+          name?: string
+          owner_id?: string
+          status?: string
+          updated_at?: string
+        }
+        Relationships: []
+      }
       ai_models: {
         Row: {
           context_window: number | null

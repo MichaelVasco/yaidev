@@ -1,0 +1,4 @@
+- [ ] Add owner-scoped agent registry, execution history, event records, and row-level access rules.
+- [ ] Record real AI workspace lifecycle events from the existing server function.
+- [ ] Add a focused governance page and dashboard entry; update YAIDEV’s visible positioning.
+- [ ] Verify access rules, tests, and current build status; close this roadmap.
