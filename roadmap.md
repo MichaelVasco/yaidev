@@ -1,4 +1,5 @@
-- [ ] Add owner-scoped agent registry, execution history, event records, and row-level access rules.
-- [ ] Record real AI workspace lifecycle events from the existing server function.
-- [ ] Add a focused governance page and dashboard entry; update YAIDEV’s visible positioning.
-- [ ] Verify access rules, tests, and current build status; close this roadmap.
+- [ ] Reposition the existing homepage around YAIDEV’s five AI Agent reliability modules.
+- [ ] Add shared navigation and usable, owner-scoped module workspaces on the existing registry and execution records.
+- [ ] Connect real workspace execution events to the shared history; do not imply unconnected integrations are active.
+- [ ] Add a concise, evidence-bounded investor page without invented market or traction claims.
+- [ ] Verify relevant routes, empty states, access boundaries, tests, and preview status; close this roadmap.
