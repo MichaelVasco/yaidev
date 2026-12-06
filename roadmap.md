@@ -1,5 +1,3 @@
-- [ ] Reposition the existing homepage around YAIDEV’s five AI Agent reliability modules.
-- [ ] Add shared navigation and usable, owner-scoped module workspaces on the existing registry and execution records.
-- [ ] Connect real workspace execution events to the shared history; do not imply unconnected integrations are active.
-- [ ] Add a concise, evidence-bounded investor page without invented market or traction claims.
-- [ ] Verify relevant routes, empty states, access boundaries, tests, and preview status; close this roadmap.
+- [ ] Replace the existing homepage’s first-screen message with YAIDEV’s reliability identity and five module cards, while preserving working builder/auth flows.
+- [ ] Add direct, refresh-safe routes and a shared set of owner-scoped product workspaces backed only by existing records.
+- [ ] Verify the homepage, five routes, mobile presentation, and existing tests; close this roadmap.
