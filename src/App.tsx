@@ -19,6 +19,7 @@ import PaymentSuccess from "./pages/PaymentSuccess.tsx";
 import Admin from "./pages/Admin.tsx";
 import Workspace from "./pages/Workspace.tsx";
 import WorkspaceNew from "./pages/WorkspaceNew.tsx";
+import GovernanceModule from "./pages/GovernanceModule.tsx";
 import ScrollToHash from "./components/ScrollToHash";
 
 const queryClient = new QueryClient();
@@ -46,6 +47,7 @@ const App = () => (
             <Route path="/admin" element={<Admin />} />
             <Route path="/workspace/new" element={<WorkspaceNew />} />
             <Route path="/workspace/:id" element={<Workspace />} />
+            <Route path="/platform/:module" element={<GovernanceModule />} />
             <Route path="*" element={<NotFound />} />
           </Routes>
         </AuthProvider>

@@ -10,6 +10,7 @@ import ProjectsSection from "@/components/ProjectsSection";
 import BuildNowSection from "@/components/BuildNowSection";
 import ContactSection from "@/components/ContactSection";
 import Footer from "@/components/Footer";
+import ReliabilityHome from "@/components/ReliabilityHome";
 import AiBuilder from "@/components/AiBuilder";
 import PaywallModal from "@/components/PaywallModal";
 import { useAuth } from "@/contexts/AuthContext";
@@ -69,6 +70,7 @@ const Index = () => {
   return (
     <div className="min-h-screen">
       <Navbar onOpenBuilder={() => handleOpenBuilder()} />
+      <ReliabilityHome />
       <Hero />
       <AboutSection />
       <ProductsSection />

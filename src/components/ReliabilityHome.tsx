@@ -1,4 +1,4 @@
-import { ArrowDown, ArrowRight, Bot, ShieldCheck } from "lucide-react";
+import { ArrowDown, ArrowRight, Bot, ShieldCheck, WalletCards } from "lucide-react";
 import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import { governanceModules } from "@/lib/governance-modules";
@@ -30,7 +30,7 @@ export default function ReliabilityHome() {
                 <Link to="/auth">Get Started</Link>
               </Button>
               <Button asChild size="lg" variant="ghost">
-                <a href="mailto:contact@yaidev.com?subject=YAIDEV%20Platform%20Enquiry">Contact Sales</a>
+                <a href="mailto:contact@yaidev.com?subject=YAIDEV%20Platform%20Enquiry">Contact us</a>
               </Button>
             </div>
             <p className="mt-6 text-xs font-semibold uppercase tracking-[0.16em] text-muted-foreground">
@@ -96,6 +96,54 @@ export default function ReliabilityHome() {
               </Link>
             ))}
           </div>
+        </div>
+      </section>
+
+      <section id="how-it-works" className="scroll-mt-20 border-b border-border bg-background py-12 md:py-16">
+        <div className="container mx-auto max-w-7xl px-4 md:px-8">
+          <div className="max-w-2xl">
+            <p className="text-xs font-semibold uppercase tracking-[0.18em] text-primary">How YAIDEV works</p>
+            <h2 className="mt-2 text-2xl font-bold text-foreground sm:text-3xl">A shared layer for agent reliability.</h2>
+            <p className="mt-3 text-sm leading-6 text-muted-foreground">
+              Define controls, evaluate behavior, and review the evidence available to your account. External agents and runtimes are connected explicitly—not assumed.
+            </p>
+          </div>
+          <div className="mt-7 grid gap-3 md:grid-cols-3">
+            {[
+              { number: "01", title: "Register and define", text: "Describe an agent, its intended capabilities, permissions, and operating limits." },
+              { number: "02", title: "Configure controls", text: "Set evaluation scenarios, recovery guidance, and financial approval policies." },
+              { number: "03", title: "Review evidence", text: "Inspect the YAIDEV execution records and events available for your account." },
+            ].map((step) => (
+              <article key={step.number} className="border border-border bg-card p-5">
+                <span className="font-mono text-xs font-semibold text-primary">{step.number}</span>
+                <h3 className="mt-3 text-base font-semibold text-foreground">{step.title}</h3>
+                <p className="mt-2 text-sm leading-6 text-muted-foreground">{step.text}</p>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section id="paywithyai" className="scroll-mt-20 bg-secondary/40 py-12 md:py-16">
+        <div className="container mx-auto max-w-7xl px-4 md:px-8">
+          <div className="flex flex-col gap-6 border border-primary/20 bg-card p-6 shadow-sm sm:flex-row sm:items-center sm:justify-between sm:p-8">
+            <div className="max-w-3xl">
+              <div className="flex flex-wrap items-center gap-3">
+                <span className="flex size-11 items-center justify-center border border-primary/20 bg-primary/10 text-primary"><WalletCards size={21} /></span>
+                <p className="text-xs font-semibold uppercase tracking-[0.18em] text-primary">Upcoming integration</p>
+              </div>
+              <h2 className="mt-4 text-2xl font-bold text-foreground sm:text-3xl">PAYWITHYAI — Payment Infrastructure for AI Agents.</h2>
+              <p className="mt-3 text-sm leading-6 text-muted-foreground">
+                Intended to enable authorised AI agents to make controlled payments under YAIDEV’s financial governance rules, including defined budgets, expenditure limits, and payment approvals. Payment integration is not currently available.
+              </p>
+            </div>
+            <a href="mailto:contact@yaidev.com?subject=YAIDEV%20Platform%20Enquiry" className="inline-flex shrink-0 items-center justify-center gap-2 border border-primary px-5 py-3 text-sm font-semibold text-primary transition-colors hover:bg-primary/5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring">
+              Contact us <ArrowRight size={16} />
+            </a>
+          </div>
+          <p className="mt-5 text-center text-sm text-muted-foreground">
+            Contact <a className="font-semibold text-primary underline-offset-4 hover:underline" href="mailto:contact@yaidev.com">contact@yaidev.com</a>
+          </p>
         </div>
       </section>
     </>

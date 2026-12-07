@@ -12,7 +12,7 @@ export const governanceModules = [
     route: "/platform/simulator",
     title: "AI Agent Simulator",
     shortTitle: "Reality Simulator",
-    description: "Configure test scenarios and success criteria for repeatable agent evaluations.",
+    description: "Set up tests and evaluation criteria for agent behaviour.",
     icon: ClipboardList,
     formTitle: "Simulation profile",
     fields: [
@@ -26,7 +26,7 @@ export const governanceModules = [
     route: "/platform/recovery",
     title: "AI Agent Recovery",
     shortTitle: "Undo",
-    description: "Document reversible operations and compensating actions before an agent runs.",
+    description: "Record action history and document supported recovery mechanisms.",
     icon: RotateCcw,
     formTitle: "Recovery profile",
     fields: [
@@ -40,7 +40,7 @@ export const governanceModules = [
     route: "/platform/verification",
     title: "AI Agent Verification",
     shortTitle: "Trust",
-    description: "Maintain agent identity, permitted capabilities, and the evidence required for review.",
+    description: "Assess agent identity, permissions, and available reliability evidence.",
     icon: BadgeCheck,
     formTitle: "Verification profile",
     fields: [
@@ -55,7 +55,7 @@ export const governanceModules = [
     route: "/platform/financial-governance",
     title: "AI Agent Financial Governance",
     shortTitle: "Agent Budget",
-    description: "Save spend limits and approval requirements for later enforcement by a connected runtime.",
+    description: "Set agent budgets, expenditure limits, and payment approval requirements.",
     icon: Banknote,
     formTitle: "Financial policy",
     fields: [
@@ -70,7 +70,7 @@ export const governanceModules = [
     route: "/platform/forensics",
     title: "AI Agent Forensics",
     shortTitle: "Agent Forensics",
-    description: "Review execution records and event evidence already stored in your YAIDEV account.",
+    description: "Review YAIDEV execution records and event evidence for incident investigation.",
     icon: ScanSearch,
     formTitle: "Investigation profile",
     fields: [

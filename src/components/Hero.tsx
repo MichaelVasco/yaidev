@@ -31,7 +31,7 @@ const Hero = () => {
       ([entry]) => { if (entry.isIntersecting) setEntered(false); },
       { threshold: 0.5 }
     );
-    const el = document.getElementById("home");
+    const el = document.getElementById("builder-home");
     if (el) observer.observe(el);
     return () => observer.disconnect();
   }, [entered]);
@@ -51,7 +51,7 @@ const Hero = () => {
 
   return (
     <section
-      id="home"
+      id="builder-home"
       className="min-h-screen flex flex-col items-center justify-center relative overflow-hidden"
       style={{ background: "linear-gradient(180deg, hsl(214 40% 96%), hsl(210 40% 98%))" }}
     >
